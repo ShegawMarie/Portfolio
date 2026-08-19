@@ -1,5 +1,3 @@
-# Portfolio
-Shegaw Marie Bishaw - Portfolio
 # Shegaw Marie Bishaw — Portfolio
 
 Personal portfolio site for **Shegaw Marie Bishaw** — Health Informatician, Lecturer, and Digital Health Researcher at the University of Gondar, Ethiopia.
